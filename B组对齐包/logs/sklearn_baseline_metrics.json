@@ -1,0 +1,84 @@
+{
+  "method": "char 1-4gram TF-IDF(min_df=2, 50k) + LogisticRegression(balanced, C=1)",
+  "feature_count": 50000,
+  "splits": {
+    "validation": {
+      "sample_count": 7001,
+      "positive_count": 136,
+      "positive_rate": 0.0194,
+      "pr_auc": 0.2411,
+      "roc_auc": 0.8226,
+      "precision_at_recall_0.3": 0.3727,
+      "precision_at_recall_0.5": 0.1214,
+      "operating_points": [
+        {
+          "threshold": 0.5,
+          "precision": 0.0925,
+          "recall": 0.5515,
+          "f1": 0.1584,
+          "accuracy": 0.8862
+        },
+        {
+          "threshold": 0.6,
+          "precision": 0.1232,
+          "recall": 0.5147,
+          "f1": 0.1989,
+          "accuracy": 0.9194
+        },
+        {
+          "threshold": 0.7,
+          "precision": 0.1966,
+          "recall": 0.4265,
+          "f1": 0.2691,
+          "accuracy": 0.955
+        },
+        {
+          "threshold": 0.8,
+          "precision": 0.2753,
+          "recall": 0.3603,
+          "f1": 0.3121,
+          "accuracy": 0.9691
+        }
+      ]
+    },
+    "test": {
+      "sample_count": 14199,
+      "positive_count": 502,
+      "positive_rate": 0.0354,
+      "pr_auc": 0.1867,
+      "roc_auc": 0.8374,
+      "precision_at_recall_0.3": 0.2801,
+      "precision_at_recall_0.5": 0.1607,
+      "operating_points": [
+        {
+          "threshold": 0.5,
+          "precision": 0.1561,
+          "recall": 0.5279,
+          "f1": 0.2409,
+          "accuracy": 0.8824
+        },
+        {
+          "threshold": 0.6,
+          "precision": 0.1914,
+          "recall": 0.4263,
+          "f1": 0.2642,
+          "accuracy": 0.9161
+        },
+        {
+          "threshold": 0.7,
+          "precision": 0.236,
+          "recall": 0.3347,
+          "f1": 0.2768,
+          "accuracy": 0.9382
+        },
+        {
+          "threshold": 0.8,
+          "precision": 0.2554,
+          "recall": 0.1873,
+          "f1": 0.2161,
+          "accuracy": 0.952
+        }
+      ]
+    }
+  }
+}

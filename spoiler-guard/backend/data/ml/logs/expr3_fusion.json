@@ -1,0 +1,108 @@
+{
+  "selection": {
+    "split": "validation",
+    "chosen_w_classifier": 0.9,
+    "validation_pr_auc": 0.2656,
+    "sweep": [
+      {
+        "w_classifier": 0.05,
+        "validation_pr_auc": 0.1461
+      },
+      {
+        "w_classifier": 0.1,
+        "validation_pr_auc": 0.1642
+      },
+      {
+        "w_classifier": 0.15,
+        "validation_pr_auc": 0.1803
+      },
+      {
+        "w_classifier": 0.2,
+        "validation_pr_auc": 0.1918
+      },
+      {
+        "w_classifier": 0.25,
+        "validation_pr_auc": 0.1974
+      },
+      {
+        "w_classifier": 0.3,
+        "validation_pr_auc": 0.1986
+      },
+      {
+        "w_classifier": 0.35,
+        "validation_pr_auc": 0.1978
+      },
+      {
+        "w_classifier": 0.4,
+        "validation_pr_auc": 0.1996
+      },
+      {
+        "w_classifier": 0.45,
+        "validation_pr_auc": 0.2056
+      },
+      {
+        "w_classifier": 0.5,
+        "validation_pr_auc": 0.2149
+      },
+      {
+        "w_classifier": 0.55,
+        "validation_pr_auc": 0.2217
+      },
+      {
+        "w_classifier": 0.6,
+        "validation_pr_auc": 0.2264
+      },
+      {
+        "w_classifier": 0.65,
+        "validation_pr_auc": 0.2326
+      },
+      {
+        "w_classifier": 0.7,
+        "validation_pr_auc": 0.2448
+      },
+      {
+        "w_classifier": 0.75,
+        "validation_pr_auc": 0.2476
+      },
+      {
+        "w_classifier": 0.8,
+        "validation_pr_auc": 0.2568
+      },
+      {
+        "w_classifier": 0.85,
+        "validation_pr_auc": 0.2623
+      },
+      {
+        "w_classifier": 0.9,
+        "validation_pr_auc": 0.2656
+      },
+      {
+        "w_classifier": 0.95,
+        "validation_pr_auc": 0.2605
+      }
+    ]
+  },
+  "test": {
+    "progress_aware_zero_shot": {
+      "note": "看进度，零样本，不训练",
+      "pr_auc": 0.2412,
+      "roc_auc": 0.7226
+    },
+    "progress_blind_supervised": {
+      "note": "不看进度，监督训练",
+      "pr_auc": 0.1867,
+      "roc_auc": 0.8374
+    },
+    "fusion": {
+      "note": "融合 w=0.9",
+      "pr_auc": 0.209,
+      "roc_auc": 0.8551
+    },
+    "fusion_equal": {
+      "note": "融合 w=0.5 对照",
+      "pr_auc": 0.285,
+      "roc_auc": 0.8519
+    },
+    "positive_rate_random": 0.0354
+  }
+}

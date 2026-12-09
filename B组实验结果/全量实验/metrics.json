@@ -1,0 +1,36 @@
+{
+  "training_rows": 49105,
+  "pilot": false,
+  "validation": {
+    "precision": 0.15120274914089346,
+    "recall": 0.3235294117647059,
+    "f1": 0.20608899297423888,
+    "confusion_matrix_TN_FP_FN_TP": [
+      6618,
+      247,
+      92,
+      44
+    ],
+    "rows": 7001,
+    "positives": 136,
+    "threshold": 0.85,
+    "pr_auc": 0.11564889436613242,
+    "roc_auc": 0.8360283406880596
+  },
+  "test": {
+    "precision": 0.12980769230769232,
+    "recall": 0.2151394422310757,
+    "f1": 0.1619190404797601,
+    "confusion_matrix_TN_FP_FN_TP": [
+      12973,
+      724,
+      394,
+      108
+    ],
+    "rows": 14199,
+    "positives": 502,
+    "threshold": 0.85,
+    "pr_auc": 0.09673060895854715,
+    "roc_auc": 0.710320214360489
+  }
+}

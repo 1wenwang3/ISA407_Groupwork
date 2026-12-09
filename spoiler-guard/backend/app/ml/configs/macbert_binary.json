@@ -1,0 +1,11 @@
+{
+  "name": "binary-macbert-interface",
+  "task": "binary",
+  "model_path": "data/models/macbert-spoiler-binary",
+  "labels": ["non_spoiler", "spoiler"],
+  "max_length": 128,
+  "batch_size": 16,
+  "device": "cpu",
+  "problem_type": "single_label_classification",
+  "notes": "Interface/config only. Loading requires a locally trained checkpoint and an isolated environment with torch and transformers. Runtime downloads are disabled."
+}

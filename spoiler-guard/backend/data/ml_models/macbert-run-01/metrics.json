@@ -1,0 +1,188 @@
+{
+  "best_epoch": 1,
+  "validation": [
+    {
+      "sample_count": 7001,
+      "accuracy": 0.9745750607056135,
+      "precision_macro": 0.6675018530367629,
+      "recall_macro": 0.6699155991602759,
+      "f1_macro": 0.6686993815187245,
+      "precision_weighted": 0.9747577064796915,
+      "recall_weighted": 0.9745750607056135,
+      "f1_weighted": 0.9746660004050892,
+      "per_class": {
+        "non_spoiler": {
+          "precision": 0.9871776191170042,
+          "recall": 0.9868900218499636,
+          "f1": 0.9870337995337995,
+          "support": 6865
+        },
+        "spoiler": {
+          "precision": 0.34782608695652173,
+          "recall": 0.35294117647058826,
+          "f1": 0.3503649635036496,
+          "support": 136
+        }
+      },
+      "confusion_matrix": [
+        [
+          6775,
+          90
+        ],
+        [
+          88,
+          48
+        ]
+      ],
+      "labels": [
+        "non_spoiler",
+        "spoiler"
+      ],
+      "support_by_label": {
+        "non_spoiler": 6865,
+        "spoiler": 136
+      }
+    },
+    {
+      "sample_count": 7001,
+      "accuracy": 0.9768604485073561,
+      "precision_macro": 0.6829237659246363,
+      "recall_macro": 0.6458554689173557,
+      "f1_macro": 0.6621453032393672,
+      "precision_weighted": 0.9744344419893557,
+      "recall_weighted": 0.9768604485073561,
+      "f1_weighted": 0.9755563158941396,
+      "per_class": {
+        "non_spoiler": {
+          "precision": 0.9862179022196431,
+          "recall": 0.9902403495994173,
+          "f1": 0.9882250327082426,
+          "support": 6865
+        },
+        "spoiler": {
+          "precision": 0.37962962962962965,
+          "recall": 0.3014705882352941,
+          "f1": 0.33606557377049184,
+          "support": 136
+        }
+      },
+      "confusion_matrix": [
+        [
+          6798,
+          67
+        ],
+        [
+          95,
+          41
+        ]
+      ],
+      "labels": [
+        "non_spoiler",
+        "spoiler"
+      ],
+      "support_by_label": {
+        "non_spoiler": 6865,
+        "spoiler": 136
+      }
+    },
+    {
+      "sample_count": 7001,
+      "accuracy": 0.962291101271247,
+      "precision_macro": 0.6083461736004109,
+      "recall_macro": 0.6852737671907801,
+      "f1_macro": 0.6354767708801742,
+      "precision_weighted": 0.973133341359188,
+      "recall_weighted": 0.962291101271247,
+      "f1_weighted": 0.9672211711217683,
+      "per_class": {
+        "non_spoiler": {
+          "precision": 0.9878787878787879,
+          "recall": 0.9734887108521486,
+          "f1": 0.980630961115187,
+          "support": 6865
+        },
+        "spoiler": {
+          "precision": 0.2288135593220339,
+          "recall": 0.39705882352941174,
+          "f1": 0.2903225806451613,
+          "support": 136
+        }
+      },
+      "confusion_matrix": [
+        [
+          6683,
+          182
+        ],
+        [
+          82,
+          54
+        ]
+      ],
+      "labels": [
+        "non_spoiler",
+        "spoiler"
+      ],
+      "support_by_label": {
+        "non_spoiler": 6865,
+        "spoiler": 136
+      }
+    }
+  ],
+  "test": {
+    "sample_count": 14199,
+    "accuracy": 0.9549264032678357,
+    "precision_macro": 0.5971419864999129,
+    "recall_macro": 0.549654561283231,
+    "f1_macro": 0.5640210681698764,
+    "precision_weighted": 0.9418638104687148,
+    "recall_weighted": 0.9549264032678357,
+    "f1_weighted": 0.9476578027639689,
+    "per_class": {
+      "non_spoiler": {
+        "precision": 0.9680934968093496,
+        "recall": 0.9857633058333942,
+        "f1": 0.9768485023874982,
+        "support": 13697
+      },
+      "spoiler": {
+        "precision": 0.2261904761904762,
+        "recall": 0.11354581673306773,
+        "f1": 0.15119363395225466,
+        "support": 502
+      }
+    },
+    "confusion_matrix": [
+      [
+        13502,
+        195
+      ],
+      [
+        445,
+        57
+      ]
+    ],
+    "labels": [
+      "non_spoiler",
+      "spoiler"
+    ],
+    "support_by_label": {
+      "non_spoiler": 13697,
+      "spoiler": 502
+    }
+  },
+  "settings": {
+    "data": "/Users/wangwen/Desktop/ml/datasets",
+    "model": "../data/models/chinese-macbert-base",
+    "output": "../data/ml_models/macbert-run-01",
+    "check_only": false,
+    "epochs": 3,
+    "batch_size": 16,
+    "lr": 2e-05,
+    "seed": 42
+  },
+  "device": "mps",
+  "class_weights": [
+    1.0,
+    4.681253910064697
+  ]
+}

@@ -1,0 +1,2267 @@
+{
+  "stage_count": 161,
+  "decision_points": 322,
+  "progress_aware_accuracy": 1.0,
+  "progress_blind_accuracy": 0.5,
+  "classifier_positive_rate": 0.3416,
+  "progress_discrimination": {
+    "progress_aware": 1.0,
+    "progress_blind": 0.0
+  },
+  "rows": [
+    {
+      "stage_id": "E0101-S1",
+      "episode": 1,
+      "reveal_sec": 181,
+      "rule": [
+        true,
+        false
+      ],
+      "classifier": [
+        false,
+        false
+      ],
+      "score": 0.3334
+    },
+    {
+      "stage_id": "E0101-S2",
+      "episode": 1,
+      "reveal_sec": 388,
+      "rule": [
+        true,
+        false
+      ],
+      "classifier": [
+        false,
+        false
+      ],
+      "score": 0.0655
+    },
+    {
+      "stage_id": "E0102-S1",
+      "episode": 1,
+      "reveal_sec": 500,
+      "rule": [
+        true,
+        false
+      ],
+      "classifier": [
+        true,
+        true
+      ],
+      "score": 0.6958
+    },
+    {
+      "stage_id": "E0102-S2",
+      "episode": 1,
+      "reveal_sec": 1087,
+      "rule": [
+        true,
+        false
+      ],
+      "classifier": [
+        true,
+        true
+      ],
+      "score": 0.5468
+    },
+    {
+      "stage_id": "E0102-S3",
+      "episode": 1,
+      "reveal_sec": 1163,
+      "rule": [
+        true,
+        false
+      ],
+      "classifier": [
+        false,
+        false
+      ],
+      "score": 0.2501
+    },
+    {
+      "stage_id": "E0103-S1",
+      "episode": 1,
+      "reveal_sec": 620,
+      "rule": [
+        true,
+        false
+      ],
+      "classifier": [
+        true,
+        true
+      ],
+      "score": 0.6049
+    },
+    {
+      "stage_id": "E0103-S2",
+      "episode": 1,
+      "reveal_sec": 695,
+      "rule": [
+        true,
+        false
+      ],
+      "classifier": [
+        true,
+        true
+      ],
+      "score": 0.5197
+    },
+    {
+      "stage_id": "E0103-S3",
+      "episode": 1,
+      "reveal_sec": 1674,
+      "rule": [
+        true,
+        false
+      ],
+      "classifier": [
+        false,
+        false
+      ],
+      "score": 0.4158
+    },
+    {
+      "stage_id": "E0104-S1",
+      "episode": 1,
+      "reveal_sec": 1284,
+      "rule": [
+        true,
+        false
+      ],
+      "classifier": [
+        true,
+        true
+      ],
+      "score": 0.5799
+    },
+    {
+      "stage_id": "E0104-S2",
+      "episode": 1,
+      "reveal_sec": 1398,
+      "rule": [
+        true,
+        false
+      ],
+      "classifier": [
+        true,
+        true
+      ],
+      "score": 0.6453
+    },
+    {
+      "stage_id": "E0104-S3",
+      "episode": 1,
+      "reveal_sec": 1505,
+      "rule": [
+        true,
+        false
+      ],
+      "classifier": [
+        true,
+        true
+      ],
+      "score": 0.5976
+    },
+    {
+      "stage_id": "E0104-S4",
+      "episode": 1,
+      "reveal_sec": 1284,
+      "rule": [
+        true,
+        false
+      ],
+      "classifier": [
+        false,
+        false
+      ],
+      "score": 0.3591
+    },
+    {
+      "stage_id": "E0105-S1",
+      "episode": 1,
+      "reveal_sec": 1903,
+      "rule": [
+        true,
+        false
+      ],
+      "classifier": [
+        true,
+        true
+      ],
+      "score": 0.9557
+    },
+    {
+      "stage_id": "E0105-S2",
+      "episode": 1,
+      "reveal_sec": 2685,
+      "rule": [
+        true,
+        false
+      ],
+      "classifier": [
+        true,
+        true
+      ],
+      "score": 0.9767
+    },
+    {
+      "stage_id": "E0105-S3",
+      "episode": 1,
+      "reveal_sec": 2708,
+      "rule": [
+        true,
+        false
+      ],
+      "classifier": [
+        true,
+        true
+      ],
+      "score": 0.9224
+    },
+    {
+      "stage_id": "E0105-S4",
+      "episode": 1,
+      "reveal_sec": 3144,
+      "rule": [
+        true,
+        false
+      ],
+      "classifier": [
+        true,
+        true
+      ],
+      "score": 0.8651
+    },
+    {
+      "stage_id": "E0105-S5",
+      "episode": 1,
+      "reveal_sec": 3371,
+      "rule": [
+        true,
+        false
+      ],
+      "classifier": [
+        true,
+        true
+      ],
+      "score": 0.5963
+    },
+    {
+      "stage_id": "E0106-S1",
+      "episode": 1,
+      "reveal_sec": 2049,
+      "rule": [
+        true,
+        false
+      ],
+      "classifier": [
+        true,
+        true
+      ],
+      "score": 0.6584
+    },
+    {
+      "stage_id": "E0106-S2",
+      "episode": 1,
+      "reveal_sec": 2784,
+      "rule": [
+        true,
+        false
+      ],
+      "classifier": [
+        false,
+        false
+      ],
+      "score": 0.4888
+    },
+    {
+      "stage_id": "E0106-S3",
+      "episode": 1,
+      "reveal_sec": 2811,
+      "rule": [
+        true,
+        false
+      ],
+      "classifier": [
+        false,
+        false
+      ],
+      "score": 0.3631
+    },
+    {
+      "stage_id": "E0106-S4",
+      "episode": 1,
+      "reveal_sec": 3014,
+      "rule": [
+        true,
+        false
+      ],
+      "classifier": [
+        true,
+        true
+      ],
+      "score": 0.7033
+    },
+    {
+      "stage_id": "E0106-S5",
+      "episode": 1,
+      "reveal_sec": 3371,
+      "rule": [
+        true,
+        false
+      ],
+      "classifier": [
+        true,
+        true
+      ],
+      "score": 0.8423
+    },
+    {
+      "stage_id": "E0201-S1",
+      "episode": 2,
+      "reveal_sec": 77,
+      "rule": [
+        true,
+        false
+      ],
+      "classifier": [
+        true,
+        true
+      ],
+      "score": 0.632
+    },
+    {
+      "stage_id": "E0201-S2",
+      "episode": 2,
+      "reveal_sec": 168,
+      "rule": [
+        true,
+        false
+      ],
+      "classifier": [
+        false,
+        false
+      ],
+      "score": 0.3685
+    },
+    {
+      "stage_id": "E0201-S3",
+      "episode": 2,
+      "reveal_sec": 216,
+      "rule": [
+        true,
+        false
+      ],
+      "classifier": [
+        true,
+        true
+      ],
+      "score": 0.7003
+    },
+    {
+      "stage_id": "E0201-S4",
+      "episode": 2,
+      "reveal_sec": 304,
+      "rule": [
+        true,
+        false
+      ],
+      "classifier": [
+        false,
+        false
+      ],
+      "score": 0.4612
+    },
+    {
+      "stage_id": "E0202-S1",
+      "episode": 2,
+      "reveal_sec": 428,
+      "rule": [
+        true,
+        false
+      ],
+      "classifier": [
+        false,
+        false
+      ],
+      "score": 0.4738
+    },
+    {
+      "stage_id": "E0202-S2",
+      "episode": 2,
+      "reveal_sec": 371,
+      "rule": [
+        true,
+        false
+      ],
+      "classifier": [
+        true,
+        true
+      ],
+      "score": 0.5091
+    },
+    {
+      "stage_id": "E0203-S1",
+      "episode": 2,
+      "reveal_sec": 475,
+      "rule": [
+        true,
+        false
+      ],
+      "classifier": [
+        false,
+        false
+      ],
+      "score": 0.3746
+    },
+    {
+      "stage_id": "E0204-S1",
+      "episode": 2,
+      "reveal_sec": 460,
+      "rule": [
+        true,
+        false
+      ],
+      "classifier": [
+        false,
+        false
+      ],
+      "score": 0.1495
+    },
+    {
+      "stage_id": "E0204-S2",
+      "episode": 2,
+      "reveal_sec": 1131,
+      "rule": [
+        true,
+        false
+      ],
+      "classifier": [
+        true,
+        true
+      ],
+      "score": 0.9577
+    },
+    {
+      "stage_id": "E0204-S3",
+      "episode": 2,
+      "reveal_sec": 1450,
+      "rule": [
+        true,
+        false
+      ],
+      "classifier": [
+        true,
+        true
+      ],
+      "score": 0.5415
+    },
+    {
+      "stage_id": "E0204-S4",
+      "episode": 2,
+      "reveal_sec": 1637,
+      "rule": [
+        true,
+        false
+      ],
+      "classifier": [
+        true,
+        true
+      ],
+      "score": 0.7063
+    },
+    {
+      "stage_id": "E0205-S1",
+      "episode": 2,
+      "reveal_sec": 1328,
+      "rule": [
+        true,
+        false
+      ],
+      "classifier": [
+        false,
+        false
+      ],
+      "score": 0.4187
+    },
+    {
+      "stage_id": "E0206-S1",
+      "episode": 2,
+      "reveal_sec": 1067,
+      "rule": [
+        true,
+        false
+      ],
+      "classifier": [
+        true,
+        true
+      ],
+      "score": 0.7313
+    },
+    {
+      "stage_id": "E0206-S2",
+      "episode": 2,
+      "reveal_sec": 1131,
+      "rule": [
+        true,
+        false
+      ],
+      "classifier": [
+        true,
+        true
+      ],
+      "score": 0.8203
+    },
+    {
+      "stage_id": "E0206-S3",
+      "episode": 2,
+      "reveal_sec": 1574,
+      "rule": [
+        true,
+        false
+      ],
+      "classifier": [
+        true,
+        true
+      ],
+      "score": 0.9686
+    },
+    {
+      "stage_id": "E0206-S4",
+      "episode": 2,
+      "reveal_sec": 1680,
+      "rule": [
+        true,
+        false
+      ],
+      "classifier": [
+        true,
+        true
+      ],
+      "score": 0.9468
+    },
+    {
+      "stage_id": "E0207-S1",
+      "episode": 2,
+      "reveal_sec": 1706,
+      "rule": [
+        true,
+        false
+      ],
+      "classifier": [
+        true,
+        true
+      ],
+      "score": 0.9248
+    },
+    {
+      "stage_id": "E0207-S2",
+      "episode": 2,
+      "reveal_sec": 1706,
+      "rule": [
+        true,
+        false
+      ],
+      "classifier": [
+        false,
+        false
+      ],
+      "score": 0.1133
+    },
+    {
+      "stage_id": "E0207-S3",
+      "episode": 2,
+      "reveal_sec": 2398,
+      "rule": [
+        true,
+        false
+      ],
+      "classifier": [
+        false,
+        false
+      ],
+      "score": 0.1314
+    },
+    {
+      "stage_id": "E0301-S1",
+      "episode": 3,
+      "reveal_sec": 67,
+      "rule": [
+        true,
+        false
+      ],
+      "classifier": [
+        false,
+        false
+      ],
+      "score": 0.2955
+    },
+    {
+      "stage_id": "E0301-S2",
+      "episode": 3,
+      "reveal_sec": 357,
+      "rule": [
+        true,
+        false
+      ],
+      "classifier": [
+        false,
+        false
+      ],
+      "score": 0.0792
+    },
+    {
+      "stage_id": "E0301-S3",
+      "episode": 3,
+      "reveal_sec": 1554,
+      "rule": [
+        true,
+        false
+      ],
+      "classifier": [
+        false,
+        false
+      ],
+      "score": 0.1915
+    },
+    {
+      "stage_id": "E0302-S1",
+      "episode": 3,
+      "reveal_sec": 568,
+      "rule": [
+        true,
+        false
+      ],
+      "classifier": [
+        true,
+        true
+      ],
+      "score": 0.8626
+    },
+    {
+      "stage_id": "E0302-S2",
+      "episode": 3,
+      "reveal_sec": 636,
+      "rule": [
+        true,
+        false
+      ],
+      "classifier": [
+        false,
+        false
+      ],
+      "score": 0.2113
+    },
+    {
+      "stage_id": "E0302-S3",
+      "episode": 3,
+      "reveal_sec": 1068,
+      "rule": [
+        true,
+        false
+      ],
+      "classifier": [
+        false,
+        false
+      ],
+      "score": 0.2381
+    },
+    {
+      "stage_id": "E0303-S1",
+      "episode": 3,
+      "reveal_sec": 1023,
+      "rule": [
+        true,
+        false
+      ],
+      "classifier": [
+        false,
+        false
+      ],
+      "score": 0.454
+    },
+    {
+      "stage_id": "E0303-S2",
+      "episode": 3,
+      "reveal_sec": 1090,
+      "rule": [
+        true,
+        false
+      ],
+      "classifier": [
+        false,
+        false
+      ],
+      "score": 0.0902
+    },
+    {
+      "stage_id": "E0304-S1",
+      "episode": 3,
+      "reveal_sec": 2394,
+      "rule": [
+        true,
+        false
+      ],
+      "classifier": [
+        true,
+        true
+      ],
+      "score": 0.6027
+    },
+    {
+      "stage_id": "E0304-S2",
+      "episode": 3,
+      "reveal_sec": 2532,
+      "rule": [
+        true,
+        false
+      ],
+      "classifier": [
+        true,
+        true
+      ],
+      "score": 0.7573
+    },
+    {
+      "stage_id": "E0305-S1",
+      "episode": 3,
+      "reveal_sec": 442,
+      "rule": [
+        true,
+        false
+      ],
+      "classifier": [
+        true,
+        true
+      ],
+      "score": 0.8239
+    },
+    {
+      "stage_id": "E0305-S2",
+      "episode": 3,
+      "reveal_sec": 2559,
+      "rule": [
+        true,
+        false
+      ],
+      "classifier": [
+        true,
+        true
+      ],
+      "score": 0.6357
+    },
+    {
+      "stage_id": "E0401-S1",
+      "episode": 4,
+      "reveal_sec": 174,
+      "rule": [
+        true,
+        false
+      ],
+      "classifier": [
+        false,
+        false
+      ],
+      "score": 0.2668
+    },
+    {
+      "stage_id": "E0401-S2",
+      "episode": 4,
+      "reveal_sec": 568,
+      "rule": [
+        true,
+        false
+      ],
+      "classifier": [
+        false,
+        false
+      ],
+      "score": 0.3037
+    },
+    {
+      "stage_id": "E0402-S1",
+      "episode": 4,
+      "reveal_sec": 247,
+      "rule": [
+        true,
+        false
+      ],
+      "classifier": [
+        false,
+        false
+      ],
+      "score": 0.1464
+    },
+    {
+      "stage_id": "E0402-S2",
+      "episode": 4,
+      "reveal_sec": 596,
+      "rule": [
+        true,
+        false
+      ],
+      "classifier": [
+        true,
+        true
+      ],
+      "score": 0.7506
+    },
+    {
+      "stage_id": "E0402-S3",
+      "episode": 4,
+      "reveal_sec": 676,
+      "rule": [
+        true,
+        false
+      ],
+      "classifier": [
+        false,
+        false
+      ],
+      "score": 0.1159
+    },
+    {
+      "stage_id": "E0403-S1",
+      "episode": 4,
+      "reveal_sec": 199,
+      "rule": [
+        true,
+        false
+      ],
+      "classifier": [
+        false,
+        false
+      ],
+      "score": 0.0832
+    },
+    {
+      "stage_id": "E0403-S2",
+      "episode": 4,
+      "reveal_sec": 224,
+      "rule": [
+        true,
+        false
+      ],
+      "classifier": [
+        false,
+        false
+      ],
+      "score": 0.1035
+    },
+    {
+      "stage_id": "E0403-S3",
+      "episode": 4,
+      "reveal_sec": 647,
+      "rule": [
+        true,
+        false
+      ],
+      "classifier": [
+        false,
+        false
+      ],
+      "score": 0.0943
+    },
+    {
+      "stage_id": "E0404-S1",
+      "episode": 4,
+      "reveal_sec": 1425,
+      "rule": [
+        true,
+        false
+      ],
+      "classifier": [
+        false,
+        false
+      ],
+      "score": 0.1214
+    },
+    {
+      "stage_id": "E0404-S2",
+      "episode": 4,
+      "reveal_sec": 1457,
+      "rule": [
+        true,
+        false
+      ],
+      "classifier": [
+        false,
+        false
+      ],
+      "score": 0.3428
+    },
+    {
+      "stage_id": "E0404-S3",
+      "episode": 4,
+      "reveal_sec": 1660,
+      "rule": [
+        true,
+        false
+      ],
+      "classifier": [
+        false,
+        false
+      ],
+      "score": 0.1456
+    },
+    {
+      "stage_id": "E0405-S1",
+      "episode": 4,
+      "reveal_sec": 2259,
+      "rule": [
+        true,
+        false
+      ],
+      "classifier": [
+        false,
+        false
+      ],
+      "score": 0.1453
+    },
+    {
+      "stage_id": "E0405-S2",
+      "episode": 4,
+      "reveal_sec": 2069,
+      "rule": [
+        true,
+        false
+      ],
+      "classifier": [
+        false,
+        false
+      ],
+      "score": 0.308
+    },
+    {
+      "stage_id": "E0405-S3",
+      "episode": 4,
+      "reveal_sec": 2559,
+      "rule": [
+        true,
+        false
+      ],
+      "classifier": [
+        false,
+        false
+      ],
+      "score": 0.2194
+    },
+    {
+      "stage_id": "E0501-S1",
+      "episode": 5,
+      "reveal_sec": 326,
+      "rule": [
+        true,
+        false
+      ],
+      "classifier": [
+        false,
+        false
+      ],
+      "score": 0.0236
+    },
+    {
+      "stage_id": "E0501-S2",
+      "episode": 5,
+      "reveal_sec": 575,
+      "rule": [
+        true,
+        false
+      ],
+      "classifier": [
+        false,
+        false
+      ],
+      "score": 0.2738
+    },
+    {
+      "stage_id": "E0502-S1",
+      "episode": 5,
+      "reveal_sec": 459,
+      "rule": [
+        true,
+        false
+      ],
+      "classifier": [
+        false,
+        false
+      ],
+      "score": 0.1251
+    },
+    {
+      "stage_id": "E0502-S2",
+      "episode": 5,
+      "reveal_sec": 680,
+      "rule": [
+        true,
+        false
+      ],
+      "classifier": [
+        false,
+        false
+      ],
+      "score": 0.0377
+    },
+    {
+      "stage_id": "E0503-S1",
+      "episode": 5,
+      "reveal_sec": 1340,
+      "rule": [
+        true,
+        false
+      ],
+      "classifier": [
+        false,
+        false
+      ],
+      "score": 0.4321
+    },
+    {
+      "stage_id": "E0503-S2",
+      "episode": 5,
+      "reveal_sec": 1720,
+      "rule": [
+        true,
+        false
+      ],
+      "classifier": [
+        false,
+        false
+      ],
+      "score": 0.1781
+    },
+    {
+      "stage_id": "E0503-S3",
+      "episode": 5,
+      "reveal_sec": 2105,
+      "rule": [
+        true,
+        false
+      ],
+      "classifier": [
+        false,
+        false
+      ],
+      "score": 0.2722
+    },
+    {
+      "stage_id": "E0503-S4",
+      "episode": 5,
+      "reveal_sec": 2212,
+      "rule": [
+        true,
+        false
+      ],
+      "classifier": [
+        false,
+        false
+      ],
+      "score": 0.463
+    },
+    {
+      "stage_id": "E0504-S1",
+      "episode": 5,
+      "reveal_sec": 1188,
+      "rule": [
+        true,
+        false
+      ],
+      "classifier": [
+        false,
+        false
+      ],
+      "score": 0.3211
+    },
+    {
+      "stage_id": "E0504-S2",
+      "episode": 5,
+      "reveal_sec": 2304,
+      "rule": [
+        true,
+        false
+      ],
+      "classifier": [
+        true,
+        true
+      ],
+      "score": 0.5077
+    },
+    {
+      "stage_id": "E0505-S1",
+      "episode": 5,
+      "reveal_sec": 2376,
+      "rule": [
+        true,
+        false
+      ],
+      "classifier": [
+        false,
+        false
+      ],
+      "score": 0.2872
+    },
+    {
+      "stage_id": "E0505-S2",
+      "episode": 5,
+      "reveal_sec": 2503,
+      "rule": [
+        true,
+        false
+      ],
+      "classifier": [
+        false,
+        false
+      ],
+      "score": 0.3164
+    },
+    {
+      "stage_id": "E0505-S3",
+      "episode": 5,
+      "reveal_sec": 2602,
+      "rule": [
+        true,
+        false
+      ],
+      "classifier": [
+        false,
+        false
+      ],
+      "score": 0.3745
+    },
+    {
+      "stage_id": "E0601-S1",
+      "episode": 6,
+      "reveal_sec": 400,
+      "rule": [
+        true,
+        false
+      ],
+      "classifier": [
+        false,
+        false
+      ],
+      "score": 0.3619
+    },
+    {
+      "stage_id": "E0601-S2",
+      "episode": 6,
+      "reveal_sec": 675,
+      "rule": [
+        true,
+        false
+      ],
+      "classifier": [
+        false,
+        false
+      ],
+      "score": 0.1541
+    },
+    {
+      "stage_id": "E0601-S3",
+      "episode": 6,
+      "reveal_sec": 529,
+      "rule": [
+        true,
+        false
+      ],
+      "classifier": [
+        false,
+        false
+      ],
+      "score": 0.0795
+    },
+    {
+      "stage_id": "E0601-S4",
+      "episode": 6,
+      "reveal_sec": 704,
+      "rule": [
+        true,
+        false
+      ],
+      "classifier": [
+        false,
+        false
+      ],
+      "score": 0.2226
+    },
+    {
+      "stage_id": "E0601-S5",
+      "episode": 6,
+      "reveal_sec": 728,
+      "rule": [
+        true,
+        false
+      ],
+      "classifier": [
+        true,
+        true
+      ],
+      "score": 0.8846
+    },
+    {
+      "stage_id": "E0602-S1",
+      "episode": 6,
+      "reveal_sec": 863,
+      "rule": [
+        true,
+        false
+      ],
+      "classifier": [
+        false,
+        false
+      ],
+      "score": 0.2951
+    },
+    {
+      "stage_id": "E0602-S2",
+      "episode": 6,
+      "reveal_sec": 1632,
+      "rule": [
+        true,
+        false
+      ],
+      "classifier": [
+        false,
+        false
+      ],
+      "score": 0.468
+    },
+    {
+      "stage_id": "E0603-S1",
+      "episode": 6,
+      "reveal_sec": 918,
+      "rule": [
+        true,
+        false
+      ],
+      "classifier": [
+        false,
+        false
+      ],
+      "score": 0.2662
+    },
+    {
+      "stage_id": "E0603-S2",
+      "episode": 6,
+      "reveal_sec": 1588,
+      "rule": [
+        true,
+        false
+      ],
+      "classifier": [
+        false,
+        false
+      ],
+      "score": 0.1522
+    },
+    {
+      "stage_id": "E0604-S1",
+      "episode": 6,
+      "reveal_sec": 1777,
+      "rule": [
+        true,
+        false
+      ],
+      "classifier": [
+        true,
+        true
+      ],
+      "score": 0.5068
+    },
+    {
+      "stage_id": "E0604-S2",
+      "episode": 6,
+      "reveal_sec": 2043,
+      "rule": [
+        true,
+        false
+      ],
+      "classifier": [
+        false,
+        false
+      ],
+      "score": 0.1809
+    },
+    {
+      "stage_id": "E0604-S3",
+      "episode": 6,
+      "reveal_sec": 1921,
+      "rule": [
+        true,
+        false
+      ],
+      "classifier": [
+        true,
+        true
+      ],
+      "score": 0.6964
+    },
+    {
+      "stage_id": "E0604-S4",
+      "episode": 6,
+      "reveal_sec": 1932,
+      "rule": [
+        true,
+        false
+      ],
+      "classifier": [
+        false,
+        false
+      ],
+      "score": 0.1286
+    },
+    {
+      "stage_id": "E0605-S1",
+      "episode": 6,
+      "reveal_sec": 2336,
+      "rule": [
+        true,
+        false
+      ],
+      "classifier": [
+        false,
+        false
+      ],
+      "score": 0.203
+    },
+    {
+      "stage_id": "E0605-S2",
+      "episode": 6,
+      "reveal_sec": 2340,
+      "rule": [
+        true,
+        false
+      ],
+      "classifier": [
+        false,
+        false
+      ],
+      "score": 0.1274
+    },
+    {
+      "stage_id": "E0605-S3",
+      "episode": 6,
+      "reveal_sec": 2417,
+      "rule": [
+        true,
+        false
+      ],
+      "classifier": [
+        false,
+        false
+      ],
+      "score": 0.0503
+    },
+    {
+      "stage_id": "E0701-S1",
+      "episode": 7,
+      "reveal_sec": 255,
+      "rule": [
+        true,
+        false
+      ],
+      "classifier": [
+        true,
+        true
+      ],
+      "score": 0.6469
+    },
+    {
+      "stage_id": "E0701-S2",
+      "episode": 7,
+      "reveal_sec": 318,
+      "rule": [
+        true,
+        false
+      ],
+      "classifier": [
+        false,
+        false
+      ],
+      "score": 0.3228
+    },
+    {
+      "stage_id": "E0702-S1",
+      "episode": 7,
+      "reveal_sec": 594,
+      "rule": [
+        true,
+        false
+      ],
+      "classifier": [
+        false,
+        false
+      ],
+      "score": 0.2604
+    },
+    {
+      "stage_id": "E0702-S2",
+      "episode": 7,
+      "reveal_sec": 875,
+      "rule": [
+        true,
+        false
+      ],
+      "classifier": [
+        false,
+        false
+      ],
+      "score": 0.355
+    },
+    {
+      "stage_id": "E0702-S3",
+      "episode": 7,
+      "reveal_sec": 1004,
+      "rule": [
+        true,
+        false
+      ],
+      "classifier": [
+        true,
+        true
+      ],
+      "score": 0.6176
+    },
+    {
+      "stage_id": "E0702-S4",
+      "episode": 7,
+      "reveal_sec": 1383,
+      "rule": [
+        true,
+        false
+      ],
+      "classifier": [
+        false,
+        false
+      ],
+      "score": 0.1615
+    },
+    {
+      "stage_id": "E0703-S1",
+      "episode": 7,
+      "reveal_sec": 410,
+      "rule": [
+        true,
+        false
+      ],
+      "classifier": [
+        true,
+        true
+      ],
+      "score": 0.547
+    },
+    {
+      "stage_id": "E0703-S2",
+      "episode": 7,
+      "reveal_sec": 1752,
+      "rule": [
+        true,
+        false
+      ],
+      "classifier": [
+        true,
+        true
+      ],
+      "score": 0.8927
+    },
+    {
+      "stage_id": "E0703-S3",
+      "episode": 7,
+      "reveal_sec": 1960,
+      "rule": [
+        true,
+        false
+      ],
+      "classifier": [
+        true,
+        true
+      ],
+      "score": 0.9704
+    },
+    {
+      "stage_id": "E0703-S4",
+      "episode": 7,
+      "reveal_sec": 2230,
+      "rule": [
+        true,
+        false
+      ],
+      "classifier": [
+        true,
+        true
+      ],
+      "score": 0.5891
+    },
+    {
+      "stage_id": "E0704-S1",
+      "episode": 7,
+      "reveal_sec": 1752,
+      "rule": [
+        true,
+        false
+      ],
+      "classifier": [
+        true,
+        true
+      ],
+      "score": 0.7333
+    },
+    {
+      "stage_id": "E0704-S2",
+      "episode": 7,
+      "reveal_sec": 2141,
+      "rule": [
+        true,
+        false
+      ],
+      "classifier": [
+        false,
+        false
+      ],
+      "score": 0.4904
+    },
+    {
+      "stage_id": "E0704-S3",
+      "episode": 7,
+      "reveal_sec": 2290,
+      "rule": [
+        true,
+        false
+      ],
+      "classifier": [
+        false,
+        false
+      ],
+      "score": 0.107
+    },
+    {
+      "stage_id": "E0704-S4",
+      "episode": 7,
+      "reveal_sec": 2358,
+      "rule": [
+        true,
+        false
+      ],
+      "classifier": [
+        false,
+        false
+      ],
+      "score": 0.2328
+    },
+    {
+      "stage_id": "E0801-S1",
+      "episode": 8,
+      "reveal_sec": 169,
+      "rule": [
+        true,
+        false
+      ],
+      "classifier": [
+        false,
+        false
+      ],
+      "score": 0.0783
+    },
+    {
+      "stage_id": "E0801-S2",
+      "episode": 8,
+      "reveal_sec": 230,
+      "rule": [
+        true,
+        false
+      ],
+      "classifier": [
+        false,
+        false
+      ],
+      "score": 0.1177
+    },
+    {
+      "stage_id": "E0802-S1",
+      "episode": 8,
+      "reveal_sec": 253,
+      "rule": [
+        true,
+        false
+      ],
+      "classifier": [
+        false,
+        false
+      ],
+      "score": 0.4761
+    },
+    {
+      "stage_id": "E0802-S2",
+      "episode": 8,
+      "reveal_sec": 355,
+      "rule": [
+        true,
+        false
+      ],
+      "classifier": [
+        true,
+        true
+      ],
+      "score": 0.518
+    },
+    {
+      "stage_id": "E0802-S3",
+      "episode": 8,
+      "reveal_sec": 1355,
+      "rule": [
+        true,
+        false
+      ],
+      "classifier": [
+        false,
+        false
+      ],
+      "score": 0.186
+    },
+    {
+      "stage_id": "E0803-S1",
+      "episode": 8,
+      "reveal_sec": 1803,
+      "rule": [
+        true,
+        false
+      ],
+      "classifier": [
+        true,
+        true
+      ],
+      "score": 0.6266
+    },
+    {
+      "stage_id": "E0803-S2",
+      "episode": 8,
+      "reveal_sec": 1832,
+      "rule": [
+        true,
+        false
+      ],
+      "classifier": [
+        false,
+        false
+      ],
+      "score": 0.3788
+    },
+    {
+      "stage_id": "E0803-S3",
+      "episode": 8,
+      "reveal_sec": 2166,
+      "rule": [
+        true,
+        false
+      ],
+      "classifier": [
+        false,
+        false
+      ],
+      "score": 0.3894
+    },
+    {
+      "stage_id": "E0804-S1",
+      "episode": 8,
+      "reveal_sec": 429,
+      "rule": [
+        true,
+        false
+      ],
+      "classifier": [
+        true,
+        true
+      ],
+      "score": 0.5445
+    },
+    {
+      "stage_id": "E0804-S2",
+      "episode": 8,
+      "reveal_sec": 799,
+      "rule": [
+        true,
+        false
+      ],
+      "classifier": [
+        false,
+        false
+      ],
+      "score": 0.1194
+    },
+    {
+      "stage_id": "E0804-S3",
+      "episode": 8,
+      "reveal_sec": 2156,
+      "rule": [
+        true,
+        false
+      ],
+      "classifier": [
+        false,
+        false
+      ],
+      "score": 0.241
+    },
+    {
+      "stage_id": "E0805-S1",
+      "episode": 8,
+      "reveal_sec": 153,
+      "rule": [
+        true,
+        false
+      ],
+      "classifier": [
+        true,
+        true
+      ],
+      "score": 0.9722
+    },
+    {
+      "stage_id": "E0805-S2",
+      "episode": 8,
+      "reveal_sec": 1214,
+      "rule": [
+        true,
+        false
+      ],
+      "classifier": [
+        false,
+        false
+      ],
+      "score": 0.1396
+    },
+    {
+      "stage_id": "E0805-S3",
+      "episode": 8,
+      "reveal_sec": 2006,
+      "rule": [
+        true,
+        false
+      ],
+      "classifier": [
+        false,
+        false
+      ],
+      "score": 0.1388
+    },
+    {
+      "stage_id": "E0901-S1",
+      "episode": 9,
+      "reveal_sec": 359,
+      "rule": [
+        true,
+        false
+      ],
+      "classifier": [
+        false,
+        false
+      ],
+      "score": 0.3382
+    },
+    {
+      "stage_id": "E0901-S2",
+      "episode": 9,
+      "reveal_sec": 442,
+      "rule": [
+        true,
+        false
+      ],
+      "classifier": [
+        false,
+        false
+      ],
+      "score": 0.3847
+    },
+    {
+      "stage_id": "E0901-S3",
+      "episode": 9,
+      "reveal_sec": 1501,
+      "rule": [
+        true,
+        false
+      ],
+      "classifier": [
+        false,
+        false
+      ],
+      "score": 0.3829
+    },
+    {
+      "stage_id": "E0902-S1",
+      "episode": 9,
+      "reveal_sec": 72,
+      "rule": [
+        true,
+        false
+      ],
+      "classifier": [
+        true,
+        true
+      ],
+      "score": 0.9372
+    },
+    {
+      "stage_id": "E0902-S2",
+      "episode": 9,
+      "reveal_sec": 291,
+      "rule": [
+        true,
+        false
+      ],
+      "classifier": [
+        false,
+        false
+      ],
+      "score": 0.0255
+    },
+    {
+      "stage_id": "E0903-S1",
+      "episode": 9,
+      "reveal_sec": 352,
+      "rule": [
+        true,
+        false
+      ],
+      "classifier": [
+        false,
+        false
+      ],
+      "score": 0.065
+    },
+    {
+      "stage_id": "E0903-S2",
+      "episode": 9,
+      "reveal_sec": 852,
+      "rule": [
+        true,
+        false
+      ],
+      "classifier": [
+        true,
+        true
+      ],
+      "score": 0.5629
+    },
+    {
+      "stage_id": "E0904-S1",
+      "episode": 9,
+      "reveal_sec": 190,
+      "rule": [
+        true,
+        false
+      ],
+      "classifier": [
+        false,
+        false
+      ],
+      "score": 0.2821
+    },
+    {
+      "stage_id": "E0904-S2",
+      "episode": 9,
+      "reveal_sec": 969,
+      "rule": [
+        true,
+        false
+      ],
+      "classifier": [
+        false,
+        false
+      ],
+      "score": 0.2136
+    },
+    {
+      "stage_id": "E0904-S3",
+      "episode": 9,
+      "reveal_sec": 1869,
+      "rule": [
+        true,
+        false
+      ],
+      "classifier": [
+        false,
+        false
+      ],
+      "score": 0.3607
+    },
+    {
+      "stage_id": "E0904-S4",
+      "episode": 9,
+      "reveal_sec": 2038,
+      "rule": [
+        true,
+        false
+      ],
+      "classifier": [
+        true,
+        true
+      ],
+      "score": 0.5462
+    },
+    {
+      "stage_id": "E0904-S5",
+      "episode": 9,
+      "reveal_sec": 2076,
+      "rule": [
+        true,
+        false
+      ],
+      "classifier": [
+        true,
+        true
+      ],
+      "score": 0.9073
+    },
+    {
+      "stage_id": "E0904-S6",
+      "episode": 9,
+      "reveal_sec": 2155,
+      "rule": [
+        true,
+        false
+      ],
+      "classifier": [
+        false,
+        false
+      ],
+      "score": 0.3497
+    },
+    {
+      "stage_id": "E0904-S7",
+      "episode": 9,
+      "reveal_sec": 2214,
+      "rule": [
+        true,
+        false
+      ],
+      "classifier": [
+        false,
+        false
+      ],
+      "score": 0.4789
+    },
+    {
+      "stage_id": "E0905-S1",
+      "episode": 9,
+      "reveal_sec": 2287,
+      "rule": [
+        true,
+        false
+      ],
+      "classifier": [
+        false,
+        false
+      ],
+      "score": 0.3505
+    },
+    {
+      "stage_id": "E0905-S2",
+      "episode": 9,
+      "reveal_sec": 2361,
+      "rule": [
+        true,
+        false
+      ],
+      "classifier": [
+        true,
+        true
+      ],
+      "score": 0.5056
+    },
+    {
+      "stage_id": "E0905-S3",
+      "episode": 9,
+      "reveal_sec": 2407,
+      "rule": [
+        true,
+        false
+      ],
+      "classifier": [
+        false,
+        false
+      ],
+      "score": 0.33
+    },
+    {
+      "stage_id": "E1001-S1",
+      "episode": 10,
+      "reveal_sec": 265,
+      "rule": [
+        true,
+        false
+      ],
+      "classifier": [
+        true,
+        true
+      ],
+      "score": 0.5595
+    },
+    {
+      "stage_id": "E1001-S2",
+      "episode": 10,
+      "reveal_sec": 599,
+      "rule": [
+        true,
+        false
+      ],
+      "classifier": [
+        false,
+        false
+      ],
+      "score": 0.0644
+    },
+    {
+      "stage_id": "E1002-S1",
+      "episode": 10,
+      "reveal_sec": 548,
+      "rule": [
+        true,
+        false
+      ],
+      "classifier": [
+        false,
+        false
+      ],
+      "score": 0.1809
+    },
+    {
+      "stage_id": "E1002-S2",
+      "episode": 10,
+      "reveal_sec": 2354,
+      "rule": [
+        true,
+        false
+      ],
+      "classifier": [
+        false,
+        false
+      ],
+      "score": 0.4149
+    },
+    {
+      "stage_id": "E1002-S3",
+      "episode": 10,
+      "reveal_sec": 2434,
+      "rule": [
+        true,
+        false
+      ],
+      "classifier": [
+        false,
+        false
+      ],
+      "score": 0.2828
+    },
+    {
+      "stage_id": "E1003-S1",
+      "episode": 10,
+      "reveal_sec": 1881,
+      "rule": [
+        true,
+        false
+      ],
+      "classifier": [
+        false,
+        false
+      ],
+      "score": 0.1634
+    },
+    {
+      "stage_id": "E1003-S2",
+      "episode": 10,
+      "reveal_sec": 2168,
+      "rule": [
+        true,
+        false
+      ],
+      "classifier": [
+        false,
+        false
+      ],
+      "score": 0.1809
+    },
+    {
+      "stage_id": "E1003-S3",
+      "episode": 10,
+      "reveal_sec": 2191,
+      "rule": [
+        true,
+        false
+      ],
+      "classifier": [
+        false,
+        false
+      ],
+      "score": 0.2995
+    },
+    {
+      "stage_id": "E1003-S4",
+      "episode": 10,
+      "reveal_sec": 2215,
+      "rule": [
+        true,
+        false
+      ],
+      "classifier": [
+        false,
+        false
+      ],
+      "score": 0.4829
+    },
+    {
+      "stage_id": "E1003-S5",
+      "episode": 10,
+      "reveal_sec": 2253,
+      "rule": [
+        true,
+        false
+      ],
+      "classifier": [
+        false,
+        false
+      ],
+      "score": 0.2077
+    },
+    {
+      "stage_id": "E1003-S6",
+      "episode": 10,
+      "reveal_sec": 2303,
+      "rule": [
+        true,
+        false
+      ],
+      "classifier": [
+        true,
+        true
+      ],
+      "score": 0.9164
+    },
+    {
+      "stage_id": "E1004-S1",
+      "episode": 10,
+      "reveal_sec": 781,
+      "rule": [
+        true,
+        false
+      ],
+      "classifier": [
+        false,
+        false
+      ],
+      "score": 0.0814
+    },
+    {
+      "stage_id": "E1004-S2",
+      "episode": 10,
+      "reveal_sec": 887,
+      "rule": [
+        true,
+        false
+      ],
+      "classifier": [
+        false,
+        false
+      ],
+      "score": 0.1765
+    },
+    {
+      "stage_id": "E1004-S3",
+      "episode": 10,
+      "reveal_sec": 781,
+      "rule": [
+        true,
+        false
+      ],
+      "classifier": [
+        false,
+        false
+      ],
+      "score": 0.1004
+    },
+    {
+      "stage_id": "E1005-S1",
+      "episode": 10,
+      "reveal_sec": 2466,
+      "rule": [
+        true,
+        false
+      ],
+      "classifier": [
+        false,
+        false
+      ],
+      "score": 0.2801
+    },
+    {
+      "stage_id": "E1005-S2",
+      "episode": 10,
+      "reveal_sec": 2552,
+      "rule": [
+        true,
+        false
+      ],
+      "classifier": [
+        true,
+        true
+      ],
+      "score": 0.7115
+    },
+    {
+      "stage_id": "E1005-S3",
+      "episode": 10,
+      "reveal_sec": 2716,
+      "rule": [
+        true,
+        false
+      ],
+      "classifier": [
+        false,
+        false
+      ],
+      "score": 0.4804
+    },
+    {
+      "stage_id": "E1005-S4",
+      "episode": 10,
+      "reveal_sec": 2857,
+      "rule": [
+        true,
+        false
+      ],
+      "classifier": [
+        false,
+        false
+      ],
+      "score": 0.2061
+    },
+    {
+      "stage_id": "E1005-S5",
+      "episode": 10,
+      "reveal_sec": 2908,
+      "rule": [
+        true,
+        false
+      ],
+      "classifier": [
+        false,
+        false
+      ],
+      "score": 0.1116
+    },
+    {
+      "stage_id": "E1006-S1",
+      "episode": 10,
+      "reveal_sec": 3170,
+      "rule": [
+        true,
+        false
+      ],
+      "classifier": [
+        false,
+        false
+      ],
+      "score": 0.1734
+    }
+  ]
+}

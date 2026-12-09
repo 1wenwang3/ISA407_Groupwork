@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="light" />
+    <title>第二集 EP02 弹幕人工标注工作台</title>
+    <link rel="stylesheet" href="/annotation/static/styles.css" />
+  </head>
+  <body>
+    <header class="app-header">
+      <div class="brand">
+        <h1>第二集 EP02 弹幕人工标注工作台</h1>
+        <p class="subtitle">
+          仅显示默认数据库中的第二集 EP02（ep_id=204579）原始弹幕。Fake AI 预标注不会显示，也不会被复制为人工标签。
+        </p>
+      </div>
+      <div class="reviewer-box">
+        <label for="reviewerInput">标注员</label>
+        <input
+          id="reviewerInput"
+          type="text"
+          maxlength="128"
+          autocomplete="off"
+          placeholder="请输入标注员名称"
+        />
+      </div>
+    </header>
+
+    <main>
+      <section class="panel progress-panel" aria-label="标注进度">
+        <div class="progress-head">
+          <div>
+            <strong id="progressTitle">正在加载进度…</strong>
+            <span id="progressPercent" class="muted"></span>
+          </div>
+          <span id="progressRemaining" class="muted"></span>
+        </div>
+        <div class="progress-track" aria-hidden="true">
+          <div id="progressBar" class="progress-bar" style="width: 0%"></div>
+        </div>
+        <div id="statsGrid" class="stats-grid"></div>
+      </section>
+
+      <section class="panel filter-panel" aria-label="筛选条件">
+        <div class="field">
+          <label for="statusFilter">标注状态</label>
+          <select id="statusFilter">
+            <option value="unannotated">未标注</option>
+            <option value="all">全部</option>
+            <option value="annotated">已标注</option>
+            <option value="confirmed">已确认（剧透 / 非剧透）</option>
+            <option value="needs_review">待复核（不确定）</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="labelFilter">标签</label>
+          <select id="labelFilter">
+            <option value="">全部标签</option>
+            <option value="spoiler">剧透</option>
+            <option value="non_spoiler">非剧透</option>
+            <option value="uncertain">不确定</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="sortFilter">视频时间排序</label>
+          <select id="sortFilter">
+            <option value="video_time_asc">从早到晚</option>
+            <option value="video_time_desc">从晚到早</option>
+          </select>
+        </div>
+        <div class="filter-actions">
+          <button id="refreshBtn" class="btn" type="button">刷新</button>
+          <button id="resumeBtn" class="btn btn-ghost" type="button">继续上次进度</button>
+        </div>
+      </section>
+
+      <section class="panel bulk-panel" aria-label="批量标注">
+        <label class="check-line">
+          <input id="selectAllCheckbox" type="checkbox" />
+          <span>全选本页</span>
+        </label>
+        <span id="selectedCount" class="muted">已选 0 条</span>
+        <div class="bulk-actions">
+          <select id="bulkLabelSelect">
+            <option value="spoiler">剧透</option>
+            <option value="non_spoiler">非剧透</option>
+            <option value="uncertain">不确定</option>
+          </select>
+          <button id="bulkApplyBtn" class="btn btn-warning" type="button">
+            批量应用标签
+          </button>
+        </div>
+      </section>
+
+      <div class="workspace">
+        <section class="panel list-panel" aria-label="弹幕列表">
+          <div class="list-head">
+            <span>弹幕</span>
+            <span id="listSummary" class="muted"></span>
+          </div>
+          <div id="itemList" class="item-list" aria-live="polite"></div>
+          <nav class="pager" aria-label="分页">
+            <button id="firstPageBtn" class="btn btn-ghost" type="button">首页</button>
+            <button id="prevPageBtn" class="btn btn-ghost" type="button">上一页</button>
+            <span id="pageInfo" class="muted">第 1 页</span>
+            <button id="nextPageBtn" class="btn btn-ghost" type="button">下一页</button>
+            <button id="lastPageBtn" class="btn btn-ghost" type="button">末页</button>
+          </nav>
+        </section>
+
+        <aside class="panel detail-panel" aria-label="标注详情">
+          <div id="detailPanel" class="detail-content">
+            <p class="empty-state">正在加载弹幕…</p>
+          </div>
+        </aside>
+      </div>
+    </main>
+
+    <div id="toast" class="toast" role="status" aria-live="polite"></div>
+    <script src="/annotation/static/app.js" defer></script>
+  </body>
+</html>

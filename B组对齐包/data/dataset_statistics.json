@@ -1,0 +1,751 @@
+{
+  "generated_at": "2026-12-08T08:43:04.113845+00:00",
+  "fixed_split_scheme": {
+    "train": [
+      "EP01",
+      "EP02",
+      "EP03",
+      "EP04",
+      "EP05",
+      "EP06",
+      "EP07"
+    ],
+    "validation": [
+      "EP08"
+    ],
+    "test": [
+      "EP09",
+      "EP10"
+    ]
+  },
+  "random_seed": null,
+  "source_database": "D:\\西浦\\NLP\\final_work\\spoiler-guard\\data\\spoiler_guard.db",
+  "source_database_sha256_before": "3a532da423baa8bc1bc8e2aacc7a98eeb7a89a6845f22013aa2178d5b7e6c526",
+  "audit": {
+    "total_review_rows": 72000,
+    "distinct_reviewed_sample_ids": 72000,
+    "duplicate_review_sample_ids": 0,
+    "reviews_without_sample": 0,
+    "episode_mismatch": 0,
+    "series_mismatch": 0,
+    "label_counts": {
+      "non_spoiler": 69132,
+      "spoiler": 2790,
+      "uncertain": 78
+    },
+    "review_status_counts": {
+      "confirmed": 71922,
+      "needs_review": 78
+    },
+    "review_action_counts": {
+      "modified": 71922,
+      "uncertain": 78
+    },
+    "spoiler_missing_spoiler_type": 2790,
+    "non_spoiler_with_spoiler_type": 0,
+    "uncertain_not_needs_review": 0,
+    "non_uncertain_not_confirmed": 0,
+    "per_episode_raw": {
+      "1": {
+        "raw_review_rows": 7200,
+        "raw_non_spoiler": 6419,
+        "raw_spoiler": 766,
+        "raw_uncertain": 15,
+        "raw_other_labels": 0
+      },
+      "2": {
+        "raw_review_rows": 7200,
+        "raw_non_spoiler": 6965,
+        "raw_spoiler": 228,
+        "raw_uncertain": 7,
+        "raw_other_labels": 0
+      },
+      "3": {
+        "raw_review_rows": 7200,
+        "raw_non_spoiler": 6800,
+        "raw_spoiler": 390,
+        "raw_uncertain": 10,
+        "raw_other_labels": 0
+      },
+      "4": {
+        "raw_review_rows": 7200,
+        "raw_non_spoiler": 6915,
+        "raw_spoiler": 270,
+        "raw_uncertain": 15,
+        "raw_other_labels": 0
+      },
+      "5": {
+        "raw_review_rows": 7200,
+        "raw_non_spoiler": 7030,
+        "raw_spoiler": 166,
+        "raw_uncertain": 4,
+        "raw_other_labels": 0
+      },
+      "6": {
+        "raw_review_rows": 7200,
+        "raw_non_spoiler": 7107,
+        "raw_spoiler": 90,
+        "raw_uncertain": 3,
+        "raw_other_labels": 0
+      },
+      "7": {
+        "raw_review_rows": 7200,
+        "raw_non_spoiler": 6960,
+        "raw_spoiler": 240,
+        "raw_uncertain": 0,
+        "raw_other_labels": 0
+      },
+      "8": {
+        "raw_review_rows": 7200,
+        "raw_non_spoiler": 7045,
+        "raw_spoiler": 137,
+        "raw_uncertain": 18,
+        "raw_other_labels": 0
+      },
+      "9": {
+        "raw_review_rows": 7200,
+        "raw_non_spoiler": 6749,
+        "raw_spoiler": 445,
+        "raw_uncertain": 6,
+        "raw_other_labels": 0
+      },
+      "10": {
+        "raw_review_rows": 7200,
+        "raw_non_spoiler": 7142,
+        "raw_spoiler": 58,
+        "raw_uncertain": 0,
+        "raw_other_labels": 0
+      }
+    },
+    "episode_mappings": [
+      {
+        "episode_no": 1,
+        "ep_id": "204577",
+        "verified": true
+      },
+      {
+        "episode_no": 2,
+        "ep_id": "204579",
+        "verified": true
+      },
+      {
+        "episode_no": 3,
+        "ep_id": "204580",
+        "verified": true
+      },
+      {
+        "episode_no": 4,
+        "ep_id": "204582",
+        "verified": true
+      },
+      {
+        "episode_no": 5,
+        "ep_id": "204583",
+        "verified": true
+      },
+      {
+        "episode_no": 6,
+        "ep_id": "204584",
+        "verified": true
+      },
+      {
+        "episode_no": 7,
+        "ep_id": "204585",
+        "verified": true
+      },
+      {
+        "episode_no": 8,
+        "ep_id": "204587",
+        "verified": true
+      },
+      {
+        "episode_no": 9,
+        "ep_id": "204588",
+        "verified": true
+      },
+      {
+        "episode_no": 10,
+        "ep_id": "204589",
+        "verified": true
+      }
+    ]
+  },
+  "split_summaries": {
+    "train": {
+      "episodes": [
+        "EP01",
+        "EP02",
+        "EP03",
+        "EP04",
+        "EP05",
+        "EP06",
+        "EP07"
+      ],
+      "episode_numbers": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "total_samples": 49105,
+      "non_spoiler": 46962,
+      "spoiler": 2143,
+      "non_spoiler_ratio": 0.9563588229304552,
+      "spoiler_ratio": 0.04364117706954485,
+      "excluded_by_reader": {
+        "no_meaningful_content": 1241,
+        "uncertain": 54
+      },
+      "raw_review_rows_in_scope": 50400,
+      "raw_uncertain_in_scope": 54
+    },
+    "validation": {
+      "episodes": [
+        "EP08"
+      ],
+      "episode_numbers": [
+        8
+      ],
+      "total_samples": 7001,
+      "non_spoiler": 6865,
+      "spoiler": 136,
+      "non_spoiler_ratio": 0.9805742036851879,
+      "spoiler_ratio": 0.019425796314812168,
+      "excluded_by_reader": {
+        "no_meaningful_content": 181,
+        "uncertain": 18
+      },
+      "raw_review_rows_in_scope": 7200,
+      "raw_uncertain_in_scope": 18
+    },
+    "test": {
+      "episodes": [
+        "EP09",
+        "EP10"
+      ],
+      "episode_numbers": [
+        9,
+        10
+      ],
+      "total_samples": 14199,
+      "non_spoiler": 13697,
+      "spoiler": 502,
+      "non_spoiler_ratio": 0.9646453975632087,
+      "spoiler_ratio": 0.035354602436791324,
+      "excluded_by_reader": {
+        "no_meaningful_content": 195,
+        "uncertain": 6
+      },
+      "raw_review_rows_in_scope": 14400,
+      "raw_uncertain_in_scope": 6
+    }
+  },
+  "per_episode": [
+    {
+      "episode_no": 1,
+      "split": "train",
+      "effective_total": 7001,
+      "non_spoiler": 6236,
+      "spoiler": 765,
+      "spoiler_ratio": 0.10927010427081846,
+      "non_spoiler_ratio": 0.8907298957291816,
+      "raw_review_rows": 7200,
+      "raw_uncertain": 15,
+      "excluded_uncertain": 15,
+      "raw_other_labels": 0,
+      "accepted_binary_samples": 7001
+    },
+    {
+      "episode_no": 2,
+      "split": "train",
+      "effective_total": 7017,
+      "non_spoiler": 6789,
+      "spoiler": 228,
+      "spoiler_ratio": 0.032492518170158184,
+      "non_spoiler_ratio": 0.9675074818298418,
+      "raw_review_rows": 7200,
+      "raw_uncertain": 7,
+      "excluded_uncertain": 7,
+      "raw_other_labels": 0,
+      "accepted_binary_samples": 7017
+    },
+    {
+      "episode_no": 3,
+      "split": "train",
+      "effective_total": 6807,
+      "non_spoiler": 6422,
+      "spoiler": 385,
+      "spoiler_ratio": 0.05655942412222712,
+      "non_spoiler_ratio": 0.9434405758777729,
+      "raw_review_rows": 7200,
+      "raw_uncertain": 10,
+      "excluded_uncertain": 10,
+      "raw_other_labels": 0,
+      "accepted_binary_samples": 6807
+    },
+    {
+      "episode_no": 4,
+      "split": "train",
+      "effective_total": 7109,
+      "non_spoiler": 6839,
+      "spoiler": 270,
+      "spoiler_ratio": 0.03798002532001688,
+      "non_spoiler_ratio": 0.9620199746799831,
+      "raw_review_rows": 7200,
+      "raw_uncertain": 15,
+      "excluded_uncertain": 15,
+      "raw_other_labels": 0,
+      "accepted_binary_samples": 7109
+    },
+    {
+      "episode_no": 5,
+      "split": "train",
+      "effective_total": 7051,
+      "non_spoiler": 6886,
+      "spoiler": 165,
+      "spoiler_ratio": 0.0234009360374415,
+      "non_spoiler_ratio": 0.9765990639625585,
+      "raw_review_rows": 7200,
+      "raw_uncertain": 4,
+      "excluded_uncertain": 4,
+      "raw_other_labels": 0,
+      "accepted_binary_samples": 7051
+    },
+    {
+      "episode_no": 6,
+      "split": "train",
+      "effective_total": 7043,
+      "non_spoiler": 6953,
+      "spoiler": 90,
+      "spoiler_ratio": 0.012778645463580861,
+      "non_spoiler_ratio": 0.9872213545364191,
+      "raw_review_rows": 7200,
+      "raw_uncertain": 3,
+      "excluded_uncertain": 3,
+      "raw_other_labels": 0,
+      "accepted_binary_samples": 7043
+    },
+    {
+      "episode_no": 7,
+      "split": "train",
+      "effective_total": 7077,
+      "non_spoiler": 6837,
+      "spoiler": 240,
+      "spoiler_ratio": 0.03391267486222976,
+      "non_spoiler_ratio": 0.9660873251377703,
+      "raw_review_rows": 7200,
+      "raw_uncertain": 0,
+      "excluded_uncertain": 0,
+      "raw_other_labels": 0,
+      "accepted_binary_samples": 7077
+    },
+    {
+      "episode_no": 8,
+      "split": "validation",
+      "effective_total": 7001,
+      "non_spoiler": 6865,
+      "spoiler": 136,
+      "spoiler_ratio": 0.019425796314812168,
+      "non_spoiler_ratio": 0.9805742036851879,
+      "raw_review_rows": 7200,
+      "raw_uncertain": 18,
+      "excluded_uncertain": 18,
+      "raw_other_labels": 0,
+      "accepted_binary_samples": 7001
+    },
+    {
+      "episode_no": 9,
+      "split": "test",
+      "effective_total": 7090,
+      "non_spoiler": 6646,
+      "spoiler": 444,
+      "spoiler_ratio": 0.06262341325811001,
+      "non_spoiler_ratio": 0.93737658674189,
+      "raw_review_rows": 7200,
+      "raw_uncertain": 6,
+      "excluded_uncertain": 6,
+      "raw_other_labels": 0,
+      "accepted_binary_samples": 7090
+    },
+    {
+      "episode_no": 10,
+      "split": "test",
+      "effective_total": 7109,
+      "non_spoiler": 7051,
+      "spoiler": 58,
+      "spoiler_ratio": 0.008158672105781403,
+      "non_spoiler_ratio": 0.9918413278942186,
+      "raw_review_rows": 7200,
+      "raw_uncertain": 0,
+      "excluded_uncertain": 0,
+      "raw_other_labels": 0,
+      "accepted_binary_samples": 7109
+    }
+  ],
+  "cross_split_checks": {
+    "sample_id_overlap_counts": {
+      "train_validation": 0,
+      "train_test": 0,
+      "validation_test": 0
+    },
+    "sample_id_overlap_examples": {
+      "train_validation": [],
+      "train_test": [],
+      "validation_test": []
+    },
+    "duplicate_sample_ids_across_all_splits": {},
+    "episode_overlap": {
+      "train_validation": [],
+      "train_test": [],
+      "validation_test": []
+    },
+    "raw_text_duplicates_across_splits": {
+      "unique_texts_appearing_in_multiple_splits": 750,
+      "affected_rows_total": 8372,
+      "examples": [
+        [
+          "为生者权，为死者言",
+          {
+            "splits": [
+              "train",
+              "validation"
+            ],
+            "counts_by_split": {
+              "train": 7,
+              "validation": 6
+            }
+          }
+        ],
+        [
+          "新闻学魅力时刻",
+          {
+            "splits": [
+              "test",
+              "train"
+            ],
+            "counts_by_split": {
+              "train": 13,
+              "test": 3
+            }
+          }
+        ],
+        [
+          "那一天的忧郁，忧郁起来",
+          {
+            "splits": [
+              "test",
+              "train",
+              "validation"
+            ],
+            "counts_by_split": {
+              "train": 11,
+              "validation": 1,
+              "test": 1
+            }
+          }
+        ],
+        [
+          "五蚂蚁～",
+          {
+            "splits": [
+              "test",
+              "train"
+            ],
+            "counts_by_split": {
+              "train": 1,
+              "test": 1
+            }
+          }
+        ],
+        [
+          "lemon警告",
+          {
+            "splits": [
+              "train",
+              "validation"
+            ],
+            "counts_by_split": {
+              "train": 1,
+              "validation": 1
+            }
+          }
+        ],
+        [
+          "可爱捏",
+          {
+            "splits": [
+              "test",
+              "train",
+              "validation"
+            ],
+            "counts_by_split": {
+              "train": 15,
+              "validation": 2,
+              "test": 2
+            }
+          }
+        ],
+        [
+          "不是哥们",
+          {
+            "splits": [
+              "test",
+              "train"
+            ],
+            "counts_by_split": {
+              "train": 4,
+              "test": 1
+            }
+          }
+        ],
+        [
+          "你是魔鬼吗",
+          {
+            "splits": [
+              "train",
+              "validation"
+            ],
+            "counts_by_split": {
+              "train": 1,
+              "validation": 1
+            }
+          }
+        ],
+        [
+          "好恐怖",
+          {
+            "splits": [
+              "test",
+              "train"
+            ],
+            "counts_by_split": {
+              "train": 5,
+              "test": 3
+            }
+          }
+        ],
+        [
+          "哈？",
+          {
+            "splits": [
+              "test",
+              "train",
+              "validation"
+            ],
+            "counts_by_split": {
+              "train": 17,
+              "validation": 1,
+              "test": 1
+            }
+          }
+        ]
+      ]
+    },
+    "normalized_text_duplicates_across_splits": {
+      "unique_texts_appearing_in_multiple_splits": 767,
+      "affected_rows_total": 8473,
+      "examples": [
+        [
+          "为生者权,为死者言",
+          {
+            "splits": [
+              "train",
+              "validation"
+            ],
+            "counts_by_split": {
+              "train": 7,
+              "validation": 6
+            }
+          }
+        ],
+        [
+          "新闻学魅力时刻",
+          {
+            "splits": [
+              "test",
+              "train"
+            ],
+            "counts_by_split": {
+              "train": 13,
+              "test": 3
+            }
+          }
+        ],
+        [
+          "那一天的忧郁,忧郁起来",
+          {
+            "splits": [
+              "test",
+              "train",
+              "validation"
+            ],
+            "counts_by_split": {
+              "train": 11,
+              "validation": 1,
+              "test": 1
+            }
+          }
+        ],
+        [
+          "五蚂蚁~",
+          {
+            "splits": [
+              "test",
+              "train"
+            ],
+            "counts_by_split": {
+              "train": 1,
+              "test": 2
+            }
+          }
+        ],
+        [
+          "lemon警告",
+          {
+            "splits": [
+              "train",
+              "validation"
+            ],
+            "counts_by_split": {
+              "train": 1,
+              "validation": 1
+            }
+          }
+        ],
+        [
+          "可爱捏",
+          {
+            "splits": [
+              "test",
+              "train",
+              "validation"
+            ],
+            "counts_by_split": {
+              "train": 15,
+              "validation": 2,
+              "test": 2
+            }
+          }
+        ],
+        [
+          "不是哥们",
+          {
+            "splits": [
+              "test",
+              "train"
+            ],
+            "counts_by_split": {
+              "train": 4,
+              "test": 1
+            }
+          }
+        ],
+        [
+          "你是魔鬼吗",
+          {
+            "splits": [
+              "train",
+              "validation"
+            ],
+            "counts_by_split": {
+              "train": 1,
+              "validation": 1
+            }
+          }
+        ],
+        [
+          "好恐怖",
+          {
+            "splits": [
+              "test",
+              "train"
+            ],
+            "counts_by_split": {
+              "train": 5,
+              "test": 3
+            }
+          }
+        ],
+        [
+          "哈?",
+          {
+            "splits": [
+              "test",
+              "train",
+              "validation"
+            ],
+            "counts_by_split": {
+              "train": 17,
+              "validation": 1,
+              "test": 1
+            }
+          }
+        ]
+      ]
+    }
+  },
+  "class_presence": {
+    "train": {
+      "has_non_spoiler": true,
+      "has_spoiler": true,
+      "non_spoiler": 46962,
+      "spoiler": 2143
+    },
+    "validation": {
+      "has_non_spoiler": true,
+      "has_spoiler": true,
+      "non_spoiler": 6865,
+      "spoiler": 136
+    },
+    "test": {
+      "has_non_spoiler": true,
+      "has_spoiler": true,
+      "non_spoiler": 13697,
+      "spoiler": 502
+    }
+  },
+  "excluded_records": {
+    "uncertain_excluded_total": 78,
+    "uncertain_excluded_by_episode": {
+      "1": 15,
+      "2": 7,
+      "3": 10,
+      "4": 15,
+      "5": 4,
+      "6": 3,
+      "7": 0,
+      "8": 18,
+      "9": 6,
+      "10": 0
+    },
+    "reader_exclusions_by_split": {
+      "train": {
+        "no_meaningful_content": 1241,
+        "uncertain": 54
+      },
+      "validation": {
+        "no_meaningful_content": 181,
+        "uncertain": 18
+      },
+      "test": {
+        "no_meaningful_content": 195,
+        "uncertain": 6
+      }
+    },
+    "notes": [
+      "uncertain rows are excluded from binary dataset by rule.",
+      "spoiler rows have missing spoiler_type in this DB; this does not affect binary labeling but would block multiclass.",
+      "No duplicate review rows, no orphan reviews, no episode/series mismatches were found."
+    ]
+  },
+  "files": {
+    "train_csv": "D:\\西浦\\NLP\\final_work\\spoiler-guard\\backend\\data\\ml\\datasets\\train.csv",
+    "validation_csv": "D:\\西浦\\NLP\\final_work\\spoiler-guard\\backend\\data\\ml\\datasets\\validation.csv",
+    "test_csv": "D:\\西浦\\NLP\\final_work\\spoiler-guard\\backend\\data\\ml\\datasets\\test.csv",
+    "split_manifest_json": "D:\\西浦\\NLP\\final_work\\spoiler-guard\\backend\\data\\ml\\datasets\\split_manifest.json",
+    "dataset_statistics_json": "D:\\西浦\\NLP\\final_work\\spoiler-guard\\backend\\data\\ml\\datasets\\dataset_statistics.json"
+  }
+}

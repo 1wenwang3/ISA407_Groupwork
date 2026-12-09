@@ -1,0 +1,92 @@
+{
+  "sample_count": 14199,
+  "positive_count": 502,
+  "method": "BGE top3 阶段中是否存在超前阶段的最高相似度（零样本，无训练）",
+  "pr_auc": 0.2412,
+  "roc_auc": 0.7226,
+  "positive_rate": 0.0354,
+  "matched_ahead_rate": 0.1336,
+  "matched_ahead_and_spoiler": 0.1133,
+  "examples": [
+    {
+      "sample_id": "36095",
+      "score": 0.6575,
+      "label": 1,
+      "matched_stage": "E1005-S5",
+      "similarity": 0.6575,
+      "ahead": true
+    },
+    {
+      "sample_id": "36286",
+      "score": 0.5679,
+      "label": 1,
+      "matched_stage": "E0903-S2",
+      "similarity": 0.5679,
+      "ahead": true
+    },
+    {
+      "sample_id": "36443",
+      "score": 0.5341,
+      "label": 1,
+      "matched_stage": "E1005-S3",
+      "similarity": 0.5341,
+      "ahead": true
+    },
+    {
+      "sample_id": "36459",
+      "score": 0.7365,
+      "label": 1,
+      "matched_stage": "E0904-S6",
+      "similarity": 0.7365,
+      "ahead": true
+    },
+    {
+      "sample_id": "36607",
+      "score": 0.8632,
+      "label": 1,
+      "matched_stage": "E1005-S3",
+      "similarity": 0.8632,
+      "ahead": true
+    },
+    {
+      "sample_id": "36667",
+      "score": 0.6376,
+      "label": 1,
+      "matched_stage": "E1004-S2",
+      "similarity": 0.6376,
+      "ahead": true
+    },
+    {
+      "sample_id": "36683",
+      "score": 0.5625,
+      "label": 1,
+      "matched_stage": "E1003-S4",
+      "similarity": 0.5625,
+      "ahead": true
+    },
+    {
+      "sample_id": "36692",
+      "score": 0.6198,
+      "label": 1,
+      "matched_stage": "E0904-S7",
+      "similarity": 0.6198,
+      "ahead": true
+    },
+    {
+      "sample_id": "36704",
+      "score": 0.5735,
+      "label": 1,
+      "matched_stage": "E1003-S2",
+      "similarity": 0.5735,
+      "ahead": true
+    },
+    {
+      "sample_id": "36741",
+      "score": 0.4635,
+      "label": 1,
+      "matched_stage": "E1003-S4",
+      "similarity": 0.4635,
+      "ahead": true
+    }
+  ]
+}

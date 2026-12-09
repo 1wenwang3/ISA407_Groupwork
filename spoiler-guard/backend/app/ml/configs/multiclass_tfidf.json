@@ -1,0 +1,26 @@
+{
+  "name": "multiclass-tfidf-baseline",
+  "task": "multiclass",
+  "algorithm": "logistic_regression",
+  "vectorizer": {
+    "feature_mode": "char",
+    "char_ngram_min": 1,
+    "char_ngram_max": 4,
+    "word_ngram_min": 1,
+    "word_ngram_max": 2,
+    "max_features": 20000,
+    "min_df": 1,
+    "sublinear_tf": true,
+    "lowercase": true,
+    "tokenizer": "regex"
+  },
+  "epochs": 20,
+  "learning_rate": 0.2,
+  "l2": 0.0001,
+  "lr_decay": 0.0,
+  "seed": 42,
+  "class_weight": "balanced",
+  "calibrate": true,
+  "early_stopping_patience": 4,
+  "require_all_classes": false
+}

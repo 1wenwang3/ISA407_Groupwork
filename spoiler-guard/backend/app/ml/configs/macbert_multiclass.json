@@ -1,0 +1,20 @@
+{
+  "name": "multiclass-macbert-interface",
+  "task": "multiclass",
+  "model_path": "data/models/macbert-spoiler-multiclass",
+  "labels": [
+    "killer_reveal",
+    "case_truth_reveal",
+    "identity_reveal",
+    "death_status_reveal",
+    "plot_twist",
+    "relationship_change",
+    "secret_reveal",
+    "ending_reveal"
+  ],
+  "max_length": 128,
+  "batch_size": 16,
+  "device": "cpu",
+  "problem_type": "single_label_classification",
+  "notes": "Eight-class head interface only. Training requires confirmed human spoiler_type labels; missing types are never filled with defaults."
+}

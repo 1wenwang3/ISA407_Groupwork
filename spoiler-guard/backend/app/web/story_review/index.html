@@ -1,0 +1,197 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>剧情事件审核工作台 · Spoiler Guard</title>
+    <link rel="stylesheet" href="/story-review/static/styles.css" />
+  </head>
+  <body>
+    <header class="app-header">
+      <div class="brand">
+        <h1>剧情事件审核工作台</h1>
+        <p class="subtitle">
+          审核 v5 剧情事件、阶段候选与跨集揭晓点。所有时间以 mm:ss 显示与编辑，内部保存毫秒；
+          阶段确认不会自动写入事件正式揭晓时间。
+        </p>
+      </div>
+      <div class="header-side">
+        <div id="stats-summary" class="stats-summary" aria-live="polite">正在加载统计…</div>
+        <button id="refresh-all" class="button button-light" type="button">刷新全部</button>
+      </div>
+    </header>
+
+    <main class="app-shell">
+      <aside class="panel event-panel">
+        <div class="panel-head">
+          <div>
+            <h2>事件列表</h2>
+            <p id="event-total" class="panel-hint">—</p>
+          </div>
+        </div>
+
+        <form id="event-filters" class="filters" autocomplete="off">
+          <label>
+            集数
+            <select id="filter-ep">
+              <option value="">全部</option>
+              <option value="1">EP01</option>
+              <option value="2">EP02</option>
+              <option value="3">EP03</option>
+              <option value="4">EP04</option>
+              <option value="5">EP05</option>
+              <option value="6">EP06</option>
+              <option value="7">EP07</option>
+              <option value="8">EP08</option>
+              <option value="9">EP09</option>
+              <option value="10">EP10</option>
+            </select>
+          </label>
+          <label>
+            事件类型
+            <select id="filter-type">
+              <option value="">全部</option>
+              <option value="killer_reveal">killer_reveal</option>
+              <option value="case_truth_reveal">case_truth_reveal</option>
+              <option value="identity_reveal">identity_reveal</option>
+              <option value="death_status_reveal">death_status_reveal</option>
+              <option value="plot_twist">plot_twist</option>
+              <option value="relationship_change">relationship_change</option>
+              <option value="secret_reveal">secret_reveal</option>
+              <option value="ending_reveal">ending_reveal</option>
+            </select>
+          </label>
+          <label>
+            事件状态
+            <select id="filter-status">
+              <option value="">全部</option>
+              <option value="draft">draft（待审核）</option>
+              <option value="confirmed">confirmed</option>
+              <option value="rejected">rejected</option>
+            </select>
+          </label>
+          <label class="filter-wide">
+            关键词
+            <input id="filter-keyword" type="search" placeholder="事件 ID / 描述 / 角色 / 关键词" />
+          </label>
+          <div class="filter-actions">
+            <button class="button" type="submit">筛选</button>
+            <button id="filter-reset" class="button button-ghost" type="button">重置</button>
+          </div>
+        </form>
+
+        <div id="event-list" class="event-list" aria-live="polite"></div>
+
+        <div class="pager">
+          <button id="events-prev" class="button button-ghost" type="button">上一页</button>
+          <span id="events-page" class="pager-label">—</span>
+          <button id="events-next" class="button button-ghost" type="button">下一页</button>
+        </div>
+      </aside>
+
+      <section class="workspace">
+        <div id="empty-state" class="panel empty-state">
+          <h2>选择一个事件开始审核</h2>
+          <p>左侧列表显示 53 个 v5 事件。审核阶段和跨集揭晓点不会自动改写事件正式揭晓时间。</p>
+        </div>
+
+        <div id="event-workspace" hidden>
+          <section class="panel" aria-labelledby="summary-heading">
+            <div class="panel-head">
+              <div>
+                <h2 id="summary-heading">事件详情</h2>
+                <p class="panel-hint">导入证据只读；人工修改只写入审核字段并保留审计日志。</p>
+              </div>
+              <div id="event-status-line" class="status-line"></div>
+            </div>
+            <div id="event-summary"></div>
+            <details class="raw-evidence">
+              <summary>查看原始导入证据（raw_evidence，只读）</summary>
+              <pre id="event-raw"></pre>
+            </details>
+          </section>
+
+          <section class="panel" aria-labelledby="editor-heading">
+            <div class="panel-head">
+              <div>
+                <h2 id="editor-heading">事件字段编辑</h2>
+                <p class="panel-hint">确认 / 驳回 / 重置都需要填写理由，并记录审核人与修改前后值。</p>
+              </div>
+            </div>
+            <form id="event-form" class="form-grid" autocomplete="off"></form>
+            <div class="actions" id="event-actions"></div>
+          </section>
+
+          <section class="panel" aria-labelledby="stage-heading">
+            <div class="panel-head">
+              <div>
+                <h2 id="stage-heading">阶段候选审核</h2>
+                <p class="panel-hint">
+                  共 <span id="stage-total">0</span> 个阶段。延续阶段若“跟随本事件最早触发点”，
+                  不允许单独修改触发时间。
+                </p>
+              </div>
+            </div>
+            <div id="stage-list" class="stage-list"></div>
+          </section>
+        </div>
+
+        <section class="panel" aria-labelledby="reveal-heading">
+          <div class="panel-head">
+            <div>
+              <h2 id="reveal-heading">跨集揭晓点审核</h2>
+              <p class="panel-hint">
+                揭晓点独立审核，确认一个点不会影响其他点，也不会自动确认事件正式 reveal_time_ms。
+              </p>
+            </div>
+            <div class="inline-filters">
+              <select id="reveal-filter-status" aria-label="揭晓点状态">
+                <option value="">全部</option>
+                <option value="needs_review">needs_review</option>
+                <option value="confirmed">confirmed</option>
+                <option value="rejected">rejected</option>
+              </select>
+              <input id="reveal-filter-ep" type="number" min="1" max="100" placeholder="集数" />
+              <button id="reveal-refresh" class="button button-ghost" type="button">刷新</button>
+            </div>
+          </div>
+          <p id="reveal-total" class="panel-hint">—</p>
+          <div id="reveal-list" class="reveal-list"></div>
+        </section>
+
+        <section id="audit-panel" class="panel" hidden aria-labelledby="audit-heading">
+          <div class="panel-head">
+            <div>
+              <h2 id="audit-heading">审计日志</h2>
+              <p class="panel-hint">最近 100 条；按时间倒序。</p>
+            </div>
+          </div>
+          <div id="audit-list" class="audit-list"></div>
+        </section>
+      </section>
+    </main>
+
+    <dialog id="decision-dialog" class="decision-dialog">
+      <form method="dialog">
+        <h2 id="decision-title">确认操作</h2>
+        <p id="decision-description" class="panel-hint"></p>
+        <label>
+          审核人
+          <input id="decision-reviewer" required maxlength="128" placeholder="例如：zhangqi" />
+        </label>
+        <label>
+          理由 / 依据（必填）
+          <textarea id="decision-reason" required maxlength="2000" rows="4" placeholder="说明为什么这样修改 / 确认 / 驳回"></textarea>
+        </label>
+        <div class="dialog-actions">
+          <button class="button button-ghost" value="cancel" formnovalidate>取消</button>
+          <button id="decision-submit" class="button" value="ok">提交</button>
+        </div>
+      </form>
+    </dialog>
+
+    <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+
+    <script src="/story-review/static/app.js"></script>
+  </body>
+</html>

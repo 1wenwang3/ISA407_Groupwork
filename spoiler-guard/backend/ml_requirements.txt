@@ -1,0 +1,24 @@
+# Optional ML dependencies. NOT installed by the project setup and NOT added to
+# the runtime backend environment automatically.
+#
+# The app/ml core (data reader, preprocessing, TF-IDF, linear models, training,
+# inference, artifacts) runs on the Python standard library only.
+#
+# Create a separate environment, verify Python 3.14 wheels first, then install
+# only the group you need. Do not point this file at backend/.venv.
+#
+# --- TF-IDF acceleration / sklearn comparison (optional) ---
+# numpy>=2.1
+# scikit-learn>=1.6
+# jieba>=0.42          # real Chinese word segmentation for feature_mode=word
+#
+# --- MacBERT fine-tuning / inference (optional, heavy) ---
+# torch>=2.5
+# transformers>=4.46
+# datasets>=3.0
+# accelerate>=1.0
+#
+# Compatibility note (2026-12): the host interpreter is Python 3.14.10. Confirm
+# that the chosen torch/transformers/numpy/scikit-learn releases publish cp314
+# wheels before installing. This repository does not assert compatibility
+# without an actual installation check.

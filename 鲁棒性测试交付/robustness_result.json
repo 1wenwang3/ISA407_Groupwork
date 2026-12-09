@@ -1,0 +1,89 @@
+{
+  "data": "test.csv",
+  "sample_count": 14199,
+  "positive_count": 502,
+  "seed": 20261210,
+  "model": "sklearn_tfidf_binary.pkl",
+  "results": {
+    "无扰动（baseline）": {
+      "sample_count": 14199,
+      "pr_auc": 0.1867,
+      "roc_auc": 0.8374,
+      "f1_at_0.5": 0.2409,
+      "precision_at_0.5": 0.1561,
+      "recall_at_0.5": 0.5279,
+      "predicted_positive_rate": 0.1196,
+      "pr_auc_drop": 0.0
+    },
+    "字符间插符号": {
+      "sample_count": 14199,
+      "pr_auc": 0.1365,
+      "roc_auc": 0.7935,
+      "f1_at_0.5": 0.1853,
+      "precision_at_0.5": 0.113,
+      "recall_at_0.5": 0.5159,
+      "predicted_positive_rate": 0.1615,
+      "pr_auc_drop": 0.0502
+    },
+    "逐字加空格": {
+      "sample_count": 14199,
+      "pr_auc": 0.1424,
+      "roc_auc": 0.8095,
+      "f1_at_0.5": 0.1797,
+      "precision_at_0.5": 0.1781,
+      "recall_at_0.5": 0.1813,
+      "predicted_positive_rate": 0.036,
+      "pr_auc_drop": 0.0443
+    },
+    "ASCII转全角": {
+      "sample_count": 14199,
+      "pr_auc": 0.1904,
+      "roc_auc": 0.8345,
+      "f1_at_0.5": 0.2453,
+      "precision_at_0.5": 0.1584,
+      "recall_at_0.5": 0.5438,
+      "predicted_positive_rate": 0.1214,
+      "pr_auc_drop": -0.0037
+    },
+    "句尾加表情": {
+      "sample_count": 14199,
+      "pr_auc": 0.1867,
+      "roc_auc": 0.8374,
+      "f1_at_0.5": 0.2409,
+      "precision_at_0.5": 0.1561,
+      "recall_at_0.5": 0.5279,
+      "predicted_positive_rate": 0.1196,
+      "pr_auc_drop": 0.0
+    },
+    "随机删字15%": {
+      "sample_count": 14199,
+      "pr_auc": 0.1572,
+      "roc_auc": 0.8174,
+      "f1_at_0.5": 0.2249,
+      "precision_at_0.5": 0.1486,
+      "recall_at_0.5": 0.4622,
+      "predicted_positive_rate": 0.1099,
+      "pr_auc_drop": 0.0295
+    },
+    "相邻字互换": {
+      "sample_count": 14199,
+      "pr_auc": 0.1689,
+      "roc_auc": 0.8264,
+      "f1_at_0.5": 0.235,
+      "precision_at_0.5": 0.1544,
+      "recall_at_0.5": 0.492,
+      "predicted_positive_rate": 0.1127,
+      "pr_auc_drop": 0.0178
+    },
+    "整句转拼音": {
+      "sample_count": 14199,
+      "pr_auc": 0.0501,
+      "roc_auc": 0.5708,
+      "f1_at_0.5": 0.0511,
+      "precision_at_0.5": 0.129,
+      "recall_at_0.5": 0.0319,
+      "predicted_positive_rate": 0.0087,
+      "pr_auc_drop": 0.1366
+    }
+  }
+}

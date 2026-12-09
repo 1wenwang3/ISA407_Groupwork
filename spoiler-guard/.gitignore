@@ -1,0 +1,53 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+
+# Env / secrets
+.env
+.env.*
+!.env.example
+**/.env
+**/.env.*
+!**/.env.example
+
+# Node / WXT
+node_modules/
+.pnpm-store/
+dist/
+.output/
+.wxt/
+*.log
+npm-debug.log*
+pnpm-debug.log*
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+build/
+
+# SQLite / local runtime data
+backend/data/*.db
+backend/data/*.sqlite
+backend/data/*.sqlite3
+backend/data/.local_service_token
+backend/data/*_token
+backend/data/*token*.txt
+
+
+# Test / coverage
+coverage/
+.playwright-report/
+test-results/
+
+# Misc
+*.local
