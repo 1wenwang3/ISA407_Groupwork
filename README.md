@@ -26,7 +26,7 @@ Equal split, 25% each. What each of us actually did:
 - **Qi Zhang** — engineering layer: project structure, EP/CID detection, danmaku and comment collection, FastAPI service and local token authentication, SQLite storage and migrations, annotation workbench, story-review workbench, extension–backend integration, in-page masking styles.
 - **Wen Wang** — supervised baselines: keyword rules, TF-IDF with logistic regression, frozen BERT, MacBERT fine-tuning archive and cross-episode duplicate analysis; robustness and normalisation-recovery experiments; writing and number-checking of the static-comparison report.
 - **Chenshan Zhao** — event base: plot timeline, the rule for splitting events into stages, second-level verification of all ten episodes, assembly of the v5 workbook; breakdown of the assignment and organisation of submission material.
-- **Yilin Lu** — progress-aware detection and evaluation: the second-level rule and three-state masking, `progress_detector.py` in the backend, episode mapping and mask styles in the extension, the three C-line experiments, D-line residual review and threshold sweep, report and reproduction structure.
+- **Yilin Lu** — progress-aware detection and evaluation: the second-level rule and three-state masking, `progress_detector.py` in the backend, episode mapping and mask styles in the extension, the three progress-aware experiments (mechanism, zero-shot, fusion), the residual review of masked comments and the threshold sweep, report and reproduction structure.
 
 Module-level ownership is mapped in `01_文档/项目代码架构说明.md`; the AI prompt record is in `prompts.md`.
 
@@ -36,10 +36,11 @@ Module-level ownership is mapped in `01_文档/项目代码架构说明.md`; the
 never_learn_papers/
 ├── README.md                     this file
 ├── prompts.md                    AI use record (English, 58 entries)
+├── never_learn_papers.pptx       class presentation (10 minutes)
 ├── 01_文档/                       documents
-│   ├── 项目代码架构说明.md          rule, data flow, code map, three experiment lines
+│   ├── 项目代码架构说明.md          rule, data flow, code map, experiment scripts
 │   ├── 静态分类对比与鲁棒性分析报告.md  TF-IDF / frozen BERT / MacBERT, mechanism, robustness
-│   ├── 进度感知实验小结.md          conclusions of the three C-line experiments
+│   ├── 进度感知实验小结.md          conclusions of the three progress-aware experiments
 │   ├── bilibili-dom-notes.md       danmaku DOM structure and scraping notes
 │   ├── danmaku_import_report.md    import statistics for the ten XML files
 │   └── MacBERT跨集重复原文分析.docx  cross-episode duplicate-message leakage check
@@ -49,7 +50,7 @@ never_learn_papers/
 │   ├── nlp_core/                   rule core: stage decision, event table, metrics, classifier baselines
 │   ├── spoiler-guard/
 │   │   ├── backend/                FastAPI + annotation + story review + ML module
-│   │   │                         data/ holds datasets, experiment logs, ten XML files, story source, model artifacts
+│   │   │                           data/ holds datasets, experiment logs, ten XML files, story source, model artifacts
 │   │   └── extension/              WXT browser extension (collect, coordinate, mask)
 │   ├── scripts/                    event base build (xlsx → csv)
 │   ├── tests/                      unit tests for the stage rule and metrics
@@ -58,7 +59,7 @@ never_learn_papers/
 │   ├── 非自然死亡_事件库_校验整理版v5.xlsx
 │   └── README_数据说明.md
 └── 04_结果/                       results
-    ├── B组实验结果/                frozen BERT full-run metrics and predictions
+    ├── 冻结BERT完整运行/            frozen BERT full-run metrics and predictions
     ├── 鲁棒性测试交付/             seven perturbation families, normalisation recovery (self-contained)
     ├── D08_残留复核/               30-row semantic residual review with human judgement
     ├── D10_鲁棒性测试结果.md        perturbation summary table
@@ -76,17 +77,24 @@ The dataset exists exactly once, at `02_代码/spoiler-guard/backend/data/ml/dat
 
 ## Main results
 
-| Line | What | Result |
-| --- | --- | --- |
-| B | TF-IDF + logistic regression (the reported baseline) | test PR-AUC 0.1867 / ROC-AUC 0.8374 |
-| B | Frozen BERT + LR | test PR-AUC 0.0967 / ROC-AUC 0.7103 |
-| B | Fine-tuned MacBERT | test PR-AUC 0.1272 / ROC-AUC 0.7410 |
-| C | 322 decision points, mechanism comparison | with progress 100% vs without progress 50% |
-| C | BGE zero-shot progress-aware detection | test PR-AUC 0.2412, no training, above TF-IDF |
-| C | Fusion | weight does not transfer across episodes, reported as a negative result |
-| D | Residual review | 1,693 masked, 185 true spoilers, 1,508 false masks; precision 10.93%, recall 36.85% |
-| D | Threshold sweep | similarity floor 0.15 → recommended 0.30 |
-| D | Seven perturbations | pinyin worst at −73.2% PR-AUC; separator-type noise fully recovered after normalisation |
+Text-only baselines, same data and same protocol (threshold chosen on validation):
+
+| Model | Test PR-AUC / ROC-AUC |
+| --- | --- |
+| TF-IDF + logistic regression (the reported baseline) | 0.1867 / 0.8374 |
+| Frozen BERT + LR | 0.0967 / 0.7103 |
+| Fine-tuned MacBERT | 0.1272 / 0.7410 |
+
+Progress-aware detection and evaluation:
+
+| What | Result |
+| --- | --- |
+| 322 decision points, mechanism comparison | with progress 100% vs without progress 50% |
+| BGE zero-shot progress-aware detection | test PR-AUC 0.2412, no training, above TF-IDF |
+| Fusion of progress and text scores | the weight selected on validation does not transfer across episodes; reported as a negative result |
+| Residual review of masked comments | 1,693 masked, 185 true spoilers, 1,508 false masks; precision 10.93%, recall 36.85% |
+| Threshold sweep | similarity floor 0.15 → recommended 0.30 |
+| Seven perturbation families | pinyin worst at −73.2% PR-AUC; separator-type damage fully recovered after normalisation |
 
 ## Reproduction
 
@@ -100,7 +108,7 @@ uvicorn app.main:app --port 8000
 ```
 
 Health check at `GET http://127.0.0.1:8000/health`; annotation workbench at `/annotation`; story review at `/story-review`.
-Local endpoints require `X-Local-Token`; the token is generated on first start at `backend/data/.local_service_token` (or create it yourself: `openssl rand -hex 32 > data/.local_service_token`).
+Local endpoints require `X-Local-Token`; the token is generated on first start at `backend/data/.local_service_token`.
 
 ### 2. Supervised baseline (TF-IDF + logistic regression)
 
@@ -134,7 +142,7 @@ python normalization_recovery.py --out normalization_run.local
 ### 5. Unit tests
 
 ```bash
-cd 02_代码 && python -m unittest discover tests   # or: python -m pytest tests
+cd 02_代码 && python -m pytest tests
 ```
 
 ### 6. Browser extension
@@ -168,4 +176,4 @@ To check that masking is actually applied, run `document.querySelectorAll('[data
 
 ## Use of AI
 
-The full prompt record is in `prompts.md` (58 entries, English). It covers code generation, debugging, experiment design and writing, and keeps rejected suggestions alongside accepted ones. No model produced annotation labels: all 72,000 danmaku were labelled by the team in the annotation workbench.
+The full prompt record is in `prompts.md` (58 entries, English). It covers code generation, debugging, experiment design and writing, and keeps rejected suggestions alongside accepted ones.

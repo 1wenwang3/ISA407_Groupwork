@@ -38,7 +38,7 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--pilot", action="store_true", help="仅用训练和验证子集检查流程")
     pilot = parser.parse_args().pilot
-    out = PROJECT / "B组实验结果" / ("流程验证" if pilot else "全量实验")
+    out = PROJECT.parent / "04_结果" / "冻结BERT完整运行" / ("流程验证" if pilot else "全量实验")
     out.mkdir(parents=True, exist_ok=True)
     encoder = FrozenBert()
     train = read_split("train", 256 if pilot else None)
